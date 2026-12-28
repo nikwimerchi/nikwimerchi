@@ -1,6 +1,6 @@
 # Hi there, I'm Nikwigize! 👋
 
-**🌸 Python & Data Developer | 💻 Tech Enthusiast | 🦋 Continuous Learner**
+**🌸 Software Developer | 💻 Machine Learning & Python Enthusiast | 🦋 Continuous Learner**
 
 ![Passion](https://img.shields.io/badge/Passion-Coding-ff69b4?style=flat-square)
 ![Style](https://img.shields.io/badge/Style-Creative-8a2be2?style=flat-square)
@@ -13,17 +13,18 @@
 ## 🌸 About Me
 
 - 💖 Passionate developer focused on creating practical, data-driven solutions that positively impact communities
-- ✨ Experienced in Python, data analysis, and machine learning workflows
-- 🎯 Currently building tools for air pollution monitoring and student mental health analysis
-- 🌱 Actively expanding my knowledge in data science, visualization, and software engineering best practices
+- ✨ Experienced in Python, data analysis, machine learning, and full-stack web development
+- 🎯 Currently building tools for air pollution monitoring, student mental health analysis, and child welfare platforms
+- 🌱 Actively expanding my knowledge in data science, TypeScript/JavaScript ecosystems, and software engineering best practices
 - 💕 Enjoy collaborating on innovative projects and open-source contributions
 
 ## 🛠️ Tech Stack
 
 ### 💻 Languages & Frameworks
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
@@ -34,12 +35,20 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 🚀 Featured Projects
+## 🚀 Projects 
 
-- 🌍 **[air-pollution-monitoring](https://github.com/nikwimerchi/air-pollution-monitoring)** — Python-based air pollution monitoring tool.
-- 🧠 **[student-mental-health](https://github.com/nikwimerchi/student-mental-health)** — Jupyter Notebook analysis exploring student mental health data.
+### 🌐 Projects
+- 🧠 **[student-mental-health](https://github.com/nikwimerchi/student-mental-health)** — Jupyter Notebook analysis exploring student mental health data (`Jupyter Notebook`).
+- 🌍 **[air-pollution-monitoring](https://github.com/nikwimerchi/air-pollution-monitoring)** — Python-based air pollution monitoring tool (`Python`).
+- 🧒 **child_welfare_portal** — Child welfare web portal built with TypeScript (`TypeScript`).
+- 🖼️ **saver_images** — Image saving utility and tool (`JavaScript`).
+- 🔍 **Devsearchpro** — Developer search and web platform styled with CSS (`CSS`).
+- ⚡ **magus-tech** — Tech web application built with TypeScript (`TypeScript`).
+- 
+
 
 ## 📫 Connect With Me
 
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikwimerchi@gmail.com)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nikwimerchi)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nikwimerchi)
