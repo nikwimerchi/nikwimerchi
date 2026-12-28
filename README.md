@@ -1,6 +1,6 @@
 # Hi there, I'm Nikwigize! 👋
 
-**🌸 Software Developer | 💻 Machine Learning & Python Enthusiast | 🦋 Continuous Learner**
+**🌸 Software Developer | 💻 Machine Learning | 🦋 Continuous Learner**
 
 ![Passion](https://img.shields.io/badge/Passion-Coding-ff69b4?style=flat-square)
 ![Style](https://img.shields.io/badge/Style-Creative-8a2be2?style=flat-square)
